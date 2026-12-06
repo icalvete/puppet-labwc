@@ -33,6 +33,8 @@ class labwc (
     'network-manager-applet', 'blueman', 'sway-notification-center', 'pavucontrol',
     # screen sharing, background, lock, idle, outputs and their power
     'xdg-desktop-portal-wlr', 'swaybg', 'swaylock', 'swayidle', 'wlr-randr', 'wlopm',
+    # screenshots: pick an area and copy to the clipboard (grim is often there already: left out)
+    'slurp', 'wl-clipboard',
   ]
 
   if $ensure == 'present' {

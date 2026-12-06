@@ -21,7 +21,9 @@ Packages, all with `--no-install-recommends`:
   tray), blueman (bluetooth), sway-notification-center (quick settings and notifications)
   and pavucontrol (sound);
 - xdg-desktop-portal-wlr (screen sharing), swaybg, swaylock, swayidle, wlr-randr and wlopm
-  (turn outputs off when idle).
+  (turn outputs off when idle);
+- slurp and wl-clipboard, for screenshots of an area and to the clipboard. grim is left out:
+  Ubuntu's desktop often has it already, and absent would purge it.
 
 `ensure => absent` purges exactly that list, so it must not include anything the machine
 had before.

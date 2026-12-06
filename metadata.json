@@ -1,6 +1,6 @@
 {
   "name": "icalvete-labwc",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": "icalvete",
   "summary": "labwc, a light stacking Wayland compositor, as an extra login session, with a clean way back",
   "license": "Apache-2.0",
