@@ -20,7 +20,8 @@ Packages, all with `--no-install-recommends`:
 - what is useful one click away: network-manager-applet (network, wifi and VPN in the
   tray), blueman (bluetooth), sway-notification-center (quick settings and notifications)
   and pavucontrol (sound);
-- xdg-desktop-portal-wlr (screen sharing), swaybg, swaylock, swayidle, wlr-randr.
+- xdg-desktop-portal-wlr (screen sharing), swaybg, swaylock, swayidle, wlr-randr and wlopm
+  (turn outputs off when idle).
 
 `ensure => absent` purges exactly that list, so it must not include anything the machine
 had before.

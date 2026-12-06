@@ -31,8 +31,8 @@ class labwc (
     # what is useful, one click away: network, wifi and VPN (nm-applet) and bluetooth
     # (blueman) in the tray, quick settings with notifications (swaync), sound mixer
     'network-manager-applet', 'blueman', 'sway-notification-center', 'pavucontrol',
-    # screen sharing, background, lock, idle, outputs
-    'xdg-desktop-portal-wlr', 'swaybg', 'swaylock', 'swayidle', 'wlr-randr',
+    # screen sharing, background, lock, idle, outputs and their power
+    'xdg-desktop-portal-wlr', 'swaybg', 'swaylock', 'swayidle', 'wlr-randr', 'wlopm',
   ]
 
   if $ensure == 'present' {
