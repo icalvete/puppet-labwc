@@ -1,0 +1,16 @@
+{
+  "name": "icalvete-labwc",
+  "version": "0.1.0",
+  "author": "icalvete",
+  "summary": "labwc, a light stacking Wayland compositor, as an extra login session, with a clean way back",
+  "license": "Apache-2.0",
+  "source": "https://github.com/icalvete/puppet-labwc",
+  "project_page": "https://github.com/icalvete/puppet-labwc",
+  "dependencies": [],
+  "operatingsystem_support": [
+    { "operatingsystem": "Ubuntu", "operatingsystemrelease": ["26.04"] }
+  ],
+  "requirements": [
+    { "name": "puppet", "version_requirement": ">= 6.0.0 < 9.0.0" }
+  ]
+}
